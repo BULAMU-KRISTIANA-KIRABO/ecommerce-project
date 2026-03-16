@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopEasy – Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">🛍️ ShopEasy</div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="cart.html">
+        Cart <span id="cart-count" class="cart-badge">0</span>
+      </a>
+      <a href="checkout.html">Checkout</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Welcome to ShopEasy</h1>
+    <p>Find the best deals on Electronics, Fashion, Books & More</p>
+  </section>
+
+  <!-- SEARCH & FILTER -->
+  <section class="controls">
+    <input
+      type="text"
+      id="search-input"
+      placeholder="🔍 Search products..."
+      oninput="filterProducts()"
+    />
+    <div class="filter-buttons">
+      <button class="filter-btn active" onclick="filterByCategory('All')">All</button>
+      <button class="filter-btn" onclick="filterByCategory('Electronics')">Electronics</button>
+      <button class="filter-btn" onclick="filterByCategory('Fashion')">Fashion</button>
+      <button class="filter-btn" onclick="filterByCategory('Books')">Books</button>
+      <button class="filter-btn" onclick="filterByCategory('Home')">Home</button>
+    </div>
+  </section>
+
+  <!-- PRODUCT GRID -->
+  <main>
+    <div id="product-grid" class="product-grid"></div>
+    <p id="no-results" class="no-results" style="display:none;">No products found.</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ShopEasy | Makerere University Business School</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

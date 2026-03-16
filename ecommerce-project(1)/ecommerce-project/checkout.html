@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopEasy – Checkout</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">🛍️ ShopEasy</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="cart.html">
+        Cart <span id="cart-count" class="cart-badge">0</span>
+      </a>
+      <a href="checkout.html" class="active">Checkout</a>
+    </div>
+  </nav>
+
+  <main class="checkout-page">
+    <h2 class="page-title">📦 Checkout</h2>
+
+    <div class="checkout-wrapper">
+
+      <!-- ORDER SUMMARY (left) -->
+      <div class="order-summary">
+        <h3>Order Summary</h3>
+        <div id="order-items"></div>
+        <hr />
+        <p class="order-total">Total: <strong id="order-total">UGX 0</strong></p>
+      </div>
+
+      <!-- CHECKOUT FORM (right) -->
+      <div class="checkout-form-box">
+        <h3>Delivery Details</h3>
+
+        <!-- Error / success messages -->
+        <p id="form-error" class="form-error" style="display:none;"></p>
+        <p id="form-success" class="form-success" style="display:none;"></p>
+
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="e.g. John Doe" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="e.g. john@email.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="e.g. 0701234567" />
+        </div>
+
+        <div class="form-group">
+          <label for="address">Delivery Address</label>
+          <textarea id="address" rows="3" placeholder="e.g. Plot 45, Kampala Road, Kampala"></textarea>
+        </div>
+
+        <button class="btn-primary full-width" onclick="submitOrder()">
+          ✅ Place Order
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ShopEasy | Makerere University Business School</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

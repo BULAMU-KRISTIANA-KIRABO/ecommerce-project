@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopEasy – Cart</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">🛍️ ShopEasy</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="cart.html" class="active">
+        Cart <span id="cart-count" class="cart-badge">0</span>
+      </a>
+      <a href="checkout.html">Checkout</a>
+    </div>
+  </nav>
+
+  <main class="cart-page">
+    <h2 class="page-title">🛒 Your Cart</h2>
+
+    <!-- Cart items are inserted here by JS -->
+    <div id="cart-container"></div>
+
+    <!-- Summary box -->
+    <div id="cart-summary" class="cart-summary" style="display:none;">
+      <p>Total Items: <strong id="total-items">0</strong></p>
+      <p>Total Price: <strong id="total-price">UGX 0</strong></p>
+      <a href="checkout.html" class="btn-checkout">Proceed to Checkout →</a>
+    </div>
+
+    <!-- Empty cart message -->
+    <div id="empty-cart" class="empty-cart">
+      <p>😕 Your cart is empty.</p>
+      <a href="index.html" class="btn-primary">Continue Shopping</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ShopEasy | Makerere University Business School</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
